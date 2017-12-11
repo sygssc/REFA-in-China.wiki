@@ -10,7 +10,7 @@ In the wake of Industry 4.0 REFA developed to the initial starting point of ever
 
 <br>
 
-![Refa website]([GitHub](http://www.refa.de/home))
+![Refa website](http://www.refa.de/home)
 
 
 <br><br><br>
