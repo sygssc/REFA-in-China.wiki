@@ -10,6 +10,7 @@ In the wake of Industry 4.0 REFA developed to the initial starting point of ever
 
 
 ![Refa logo](sygssc.github.io/refalogo.jpg)
+![Refa logo](https://raw.githubusercontent.com/sygssc/sygssc.github.io/master/refalogo.jpg)
 
 
 
